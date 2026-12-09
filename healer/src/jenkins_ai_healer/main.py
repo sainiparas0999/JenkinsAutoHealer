@@ -7,13 +7,19 @@ def main():
             "messages": [
                 {
                     "role": "user",
-                    "content": "What is 25 + 75? Use the available tool."
+                    "content": (
+                        "Investigate the latest Jenkins deployment failure "
+                        "and identify its root cause."
+                    ),
                 }
             ]
         }
     )
 
-    print(response["messages"][-1].content)
+    report = response["structured_response"]
+
+    print("\n===== JENKINS AI HEALER REPORT =====\n")
+    print(report.model_dump_json(indent=2))
 
 
 if __name__ == "__main__":

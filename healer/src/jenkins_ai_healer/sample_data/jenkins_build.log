@@ -1,0 +1,10 @@
+Started Jenkins build #42
+Stage: Checkout - SUCCESS
+Stage: Build - SUCCESS
+Stage: Test - SUCCESS
+Stage: Deploy - FAILED
+
+Deployment payment-service failed.
+Error: ProgressDeadlineExceeded
+0 of 2 updated replicas are available.
+Deployment rollout timed out.
